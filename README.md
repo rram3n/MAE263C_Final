@@ -40,6 +40,8 @@ The drawing time came down from 1416 s to about 900 s by raising the motor bus t
 - **End effector (prismatic):** a third servo drives a herringbone rack and pinion. The pen clamp is held by two blade flexures, so it is compliant along the pen axis and stiff in every other direction. **Pressing deeper makes a bigger dot**, which gives the variable dot sizes.
 - **Links:** 2 × 175 mm. The reliable drawing area is about 100 × 100 mm.
 
+**CAD:** the full robot model is on Onshape: [open the CAD in Onshape](https://cad.onshape.com/documents/f1dd9b44c7ddd85995d66a97/w/fa03e9682c1db112fdcca4af/e/007f485ab370e7f83a1dd44b). You can rotate it and inspect each part in the browser.
+
 ## How it works
 
 ```mermaid
@@ -115,6 +117,7 @@ I designed and tuned the task-space controller and carried out the hardware test
 | [`halftone_robot.py`](halftone_robot.py) | Photo to dot toolpath (command line) |
 | [`halftone_gui.py`](halftone_gui.py) | GUI for the toolpath generator with live preview |
 | [`halftone_PID_xyz_varying_dot_size_final.ipynb`](halftone_PID_xyz_varying_dot_size_final.ipynb) | Kinematics, task-space PID, pen control, hardware runs and result plots |
+| [Onshape CAD](https://cad.onshape.com/documents/f1dd9b44c7ddd85995d66a97/w/fa03e9682c1db112fdcca4af/e/007f485ab370e7f83a1dd44b) | Mechanical design of the arm, joints and pen end effector |
 
 ## Running it
 
